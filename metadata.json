@@ -1,0 +1,5 @@
+{
+  "name": "SkywatchUA Maintenance",
+  "description": "Tactical maintenance page for SkywatchUA aerial threat tracking system, featuring system status, update logs, and emergency links.",
+  "requestFramePermissions": []
+}
